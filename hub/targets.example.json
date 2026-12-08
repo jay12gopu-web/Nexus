@@ -1,0 +1,5 @@
+{
+  "living_room_tv": "media_player.living_room_tv",
+  "bedroom_light": "light.bedroom",
+  "desk_fan": "fan.desk_fan"
+}

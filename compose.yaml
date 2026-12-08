@@ -1,0 +1,13 @@
+services:
+  nexus:
+    build: .
+    ports:
+      - "127.0.0.1:8000:8000"
+    environment:
+      NEXUS_ORIGIN: http://localhost:8000
+      NEXUS_DB: /app/data/nexus.sqlite3
+    volumes:
+      - nexus-data:/app/data
+    restart: unless-stopped
+volumes:
+  nexus-data:
